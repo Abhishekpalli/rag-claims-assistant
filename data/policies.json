@@ -1,0 +1,6 @@
+[
+  {"policy_number": "AM-AUTO-1001", "holder": "Priya Raman", "product": "auto", "start_date": "2024-02-01", "end_date": "2026-01-31", "coverage_limit_usd": 25000, "covered": ["collision", "theft", "glass", "weather"], "prior_claims_usd": [1200, 800]},
+  {"policy_number": "AM-AUTO-1002", "holder": "Daniel Okafor", "product": "auto", "start_date": "2025-06-10", "end_date": "2026-06-09", "coverage_limit_usd": 15000, "covered": ["collision", "glass"], "prior_claims_usd": []},
+  {"policy_number": "AM-HOME-2001", "holder": "Mei Chen", "product": "home", "start_date": "2023-09-01", "end_date": "2026-08-31", "coverage_limit_usd": 300000, "covered": ["fire", "storm", "water", "theft", "glass"], "prior_claims_usd": [2500]},
+  {"policy_number": "AM-HOME-2002", "holder": "Lucas Romero", "product": "home", "start_date": "2024-01-15", "end_date": "2025-01-14", "coverage_limit_usd": 250000, "covered": ["fire", "storm", "water"], "prior_claims_usd": []}
+]
